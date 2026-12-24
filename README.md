@@ -5,11 +5,11 @@
 
 The Real Estate Management & Property Listing Platform is a modern full-stack web application designed to help a real estate company showcase, advertise, and manage its property listings.
 
-The platform provides a professional experience for visitors looking to buy, rent, or explore properties while giving company administrators and agents a centralized dashboard for managing property information and customer inquiries.
+The platform provides a professional experience for visitors looking to buy, rent, or explore properties while giving comp any administrators and agents a centralized dashboard for managing property information and customer inquiries.
 
 The application consists of a responsive frontend, a RESTful backend API, and a relational database.
 
-## Project Objectives
+## Project ObjectivesDeveloper: Startup Profile
 
 - Build a professional and responsive real estate website.
 - Showcase available properties with high-quality images and detailed information.
